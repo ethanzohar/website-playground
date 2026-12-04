@@ -1,0 +1,203 @@
+{
+  "buildManifest": {
+    "serverBundles": {
+      "nodejs_eyJydW50aW1lIjoibm9kZWpzIn0": {
+        "id": "nodejs_eyJydW50aW1lIjoibm9kZWpzIn0",
+        "file": "build/server/nodejs_eyJydW50aW1lIjoibm9kZWpzIn0/index.js",
+        "config": {
+          "runtime": "nodejs"
+        }
+      }
+    },
+    "routeIdToServerBundleId": {
+      "routes/image_explode": "nodejs_eyJydW50aW1lIjoibm9kZWpzIn0",
+      "routes/mii_plaza_2": "nodejs_eyJydW50aW1lIjoibm9kZWpzIn0",
+      "routes/ascii_orbit": "nodejs_eyJydW50aW1lIjoibm9kZWpzIn0",
+      "routes/text_border": "nodejs_eyJydW50aW1lIjoibm9kZWpzIn0",
+      "routes/adrii": "nodejs_eyJydW50aW1lIjoibm9kZWpzIn0",
+      "routes/animation": "nodejs_eyJydW50aW1lIjoibm9kZWpzIn0",
+      "routes/cube_room": "nodejs_eyJydW50aW1lIjoibm9kZWpzIn0"
+    },
+    "routes": {
+      "root": {
+        "id": "root",
+        "file": "app/root.tsx",
+        "path": "",
+        "config": {}
+      },
+      "routes/image_explode": {
+        "id": "routes/image_explode",
+        "parentId": "root",
+        "file": "app/routes/image_explode.tsx",
+        "index": true,
+        "config": {
+          "runtime": "nodejs"
+        }
+      },
+      "routes/mii_plaza_2": {
+        "id": "routes/mii_plaza_2",
+        "parentId": "root",
+        "file": "app/routes/mii_plaza_2.tsx",
+        "path": "mii_plaza",
+        "config": {
+          "runtime": "nodejs"
+        }
+      },
+      "routes/ascii_orbit": {
+        "id": "routes/ascii_orbit",
+        "parentId": "root",
+        "file": "app/routes/ascii_orbit.tsx",
+        "path": "ascii_orbit",
+        "config": {
+          "runtime": "nodejs"
+        }
+      },
+      "routes/text_border": {
+        "id": "routes/text_border",
+        "parentId": "root",
+        "file": "app/routes/text_border.tsx",
+        "path": "text_border",
+        "config": {
+          "runtime": "nodejs"
+        }
+      },
+      "routes/adrii": {
+        "id": "routes/adrii",
+        "parentId": "root",
+        "file": "app/routes/adrii.tsx",
+        "path": "adri_birthday",
+        "config": {
+          "runtime": "nodejs"
+        }
+      },
+      "routes/animation": {
+        "id": "routes/animation",
+        "parentId": "root",
+        "file": "app/routes/animation.tsx",
+        "path": "animation",
+        "config": {
+          "runtime": "nodejs"
+        }
+      },
+      "routes/cube_room": {
+        "id": "routes/cube_room",
+        "parentId": "root",
+        "file": "app/routes/cube_room.tsx",
+        "path": "cube_room",
+        "config": {
+          "runtime": "nodejs"
+        }
+      }
+    }
+  },
+  "reactRouterConfig": {
+    "appDirectory": "C:/Users/ethan/Desktop/Code/personal-playground/app",
+    "basename": "/",
+    "buildDirectory": "C:/Users/ethan/Desktop/Code/personal-playground/build",
+    "future": {
+      "v8_middleware": false,
+      "unstable_optimizeDeps": false,
+      "unstable_splitRouteModules": false,
+      "unstable_subResourceIntegrity": false,
+      "unstable_viteEnvironmentApi": false
+    },
+    "routes": {
+      "root": {
+        "id": "root",
+        "file": "root.tsx",
+        "path": ""
+      },
+      "routes/image_explode": {
+        "id": "routes/image_explode",
+        "parentId": "root",
+        "file": "routes/image_explode.tsx",
+        "index": true
+      },
+      "routes/mii_plaza_2": {
+        "id": "routes/mii_plaza_2",
+        "parentId": "root",
+        "file": "routes/mii_plaza_2.tsx",
+        "path": "mii_plaza"
+      },
+      "routes/ascii_orbit": {
+        "id": "routes/ascii_orbit",
+        "parentId": "root",
+        "file": "routes/ascii_orbit.tsx",
+        "path": "ascii_orbit"
+      },
+      "routes/text_border": {
+        "id": "routes/text_border",
+        "parentId": "root",
+        "file": "routes/text_border.tsx",
+        "path": "text_border"
+      },
+      "routes/adrii": {
+        "id": "routes/adrii",
+        "parentId": "root",
+        "file": "routes/adrii.tsx",
+        "path": "adri_birthday"
+      },
+      "routes/animation": {
+        "id": "routes/animation",
+        "parentId": "root",
+        "file": "routes/animation.tsx",
+        "path": "animation"
+      },
+      "routes/cube_room": {
+        "id": "routes/cube_room",
+        "parentId": "root",
+        "file": "routes/cube_room.tsx",
+        "path": "cube_room"
+      }
+    },
+    "routeDiscovery": {
+      "mode": "lazy",
+      "manifestPath": "/__manifest"
+    },
+    "serverBuildFile": "index.js",
+    "serverModuleFormat": "esm",
+    "ssr": true,
+    "unstable_routeConfig": [
+      {
+        "id": "root",
+        "path": "",
+        "file": "root.tsx",
+        "children": [
+          {
+            "file": "routes/image_explode.tsx",
+            "index": true
+          },
+          {
+            "file": "routes/mii_plaza_2.tsx",
+            "path": "mii_plaza"
+          },
+          {
+            "file": "routes/ascii_orbit.tsx",
+            "path": "ascii_orbit"
+          },
+          {
+            "file": "routes/text_border.tsx",
+            "path": "text_border"
+          },
+          {
+            "file": "routes/adrii.tsx",
+            "path": "adri_birthday"
+          },
+          {
+            "file": "routes/animation.tsx",
+            "path": "animation"
+          },
+          {
+            "file": "routes/cube_room.tsx",
+            "path": "cube_room"
+          }
+        ]
+      }
+    ]
+  },
+  "viteConfig": {
+    "build": {
+      "assetsDir": "assets"
+    }
+  }
+}
